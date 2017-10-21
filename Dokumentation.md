@@ -78,14 +78,16 @@ Der Vorteil von NLI ist der einer etwas anderen Darstellung von Elementen die du
 Ein bekanntes Beispiel im Bereich Fachhochschule bietet die FH Münster an. Hier wurde mit einer alternativen Menüführung als Ergänzung zur Standard Searchbar gearbeitet die es Interessenten ermöglicht anhand von Aneinanderreihung von Satzbausteinen zu den gewünschten Informationen zu gelangen.
 
 <a name="abb004"></a>
-![abb004](https://www.jroehm.com/wp-content/uploads/2014/01/Bildschirmfoto-2015-04-25-um-21.38.37.png)   
-[Abbildung 4: Versicherungsrechner auf www.allianz.at](#quellen)   
+![abb004]()   
+[Abbildung 4: FH Münster NLI Beispiel_1](#quellen)  
+
 <a name="abb005"></a>
-![abb005](https://www.jroehm.com/wp-content/uploads/2014/01/Bildschirmfoto-2015-04-25-um-21.38.37.png)   
-[Abbildung 5: Versicherungsrechner auf www.allianz.at](#quellen)   
+![abb005]()   
+[Abbildung 5: FH Münster NLI Beispiel_2](#quellen)  
+
 <a name="abb006"></a>
-![abb006](https://www.jroehm.com/wp-content/uploads/2014/01/Bildschirmfoto-2015-04-25-um-21.38.37.png)   
-[Abbildung 6: Versicherungsrechner auf www.allianz.at](#quellen)   
+![abb006]()   
+[Abbildung 6: FH Münster NLI Beispiel_3](#quellen)  
 
 
 [*Startseite*](#top)
@@ -127,15 +129,22 @@ Anhand der aktuellen Inhalte der Website findet sich in Abbildung 7 eine Auflist
 - **wirtschaftliche/wissenschaftliche Interessenten** (Unternehmen, Staat, Absolventen, Community, öffentliche Einrichtungen)
 
 
-PIC 7-------------------
+<a name="abb007"></a>
+![abb007]()   
+[Abbildung 7: Auflistung einer möglichen neuen Kategorisierung der Inhalte](#quellen)   
 
 Diese Kategorisierung muss nicht endgültig sein. Abhängig von der Definition der drei Interessensgruppen lässt sich die Relevanz der einzelnen Themen für diese anpassen. Wenn man davon ausgeht, dass die Interessensgruppe „Studienganginteressierte/r“ den Zweck verwirklichen soll das Nicht-Studierende oder Personen, die den Studiengang „Medieninformatik“ nicht kennen, über eben jenen informiert werden sollen, mit dem Ziel diese potenziellen Studenten zu begeistern, dann lässt sich sowohl die Kategorisierung für die Interessensgruppe als auch deren Inhalte anpassen. Das würde aber auch bedeuten, dass der Interessensgruppe im Vergleich zum aktuellen Content relativ wenig präsentiert wird. Das macht es für die Nutzer einerseits einfacher einen Überblick über den Studiengang und dessen Inhalte zu bekommen, andererseits werden ihm auch eventuell Informationen vorenthalten die für den Nutzer persönlich relevant sein können. Trotzdem habe ich mich im Bereich „Studienganginteressierte/r“ auf die oben angegebenen Inhalte beschränkt, da ich der Meinung bin, dass diese zum Wecken eines ersten Interesses Priorität haben.
 Die Inhalte der einzelnen Oberkategorien lassen sich ebenfalls auf eine Interessensgruppe hin spezifizieren, und sei es nur in der Art wie sie präsentiert werden. Im Prototyp „Lightbox“ wurden diese Inhalte zum Teil angepasst. Diese Änderungen sind ebenfalls nicht final, sondern sollen einen Eindruck vermitteln, wie die Inhalte den Interessensgruppen entsprechend verändert werden können. Im Zuge der Überarbeitung der Medieninformatik Website werden sich viele Dinge an den neuen Designguide noch anpassen lassen.
 Die erste „Filter-Stufe“ der Inhalte auf der MI-Website ist die Unterscheidung zwischen den drei oben genannten Interessensgruppen. Um dem NLI-Ansatz zu folgen wäre eine Formulierung wie 
-_„Ich bin {Studienganginteressierte/r | aktuell Studierende/r der MI | Interessent} und suche…“_ ein möglicher Ansatz. Daraufhin folgt eine weitere Filterung, je nachdem welchen Begriff/welche Begriffe der Nutzer als nächstes auswählt. In -----------------------Abbildung 8 und Abbildung 9----------------- wird eine Möglichkeit deutlich wie dieser erste Ansatz visuell umgesetzt werden könnte. Je nach Begriffsauswahl sind eventuell zusätzliche Auswahlmöglichkeiten nötig um weiter filtern zu können.
+_„Ich bin {Studienganginteressierte/r | aktuell Studierende/r der MI | Interessent} und suche…“_ ein möglicher Ansatz. Daraufhin folgt eine weitere Filterung, je nachdem welchen Begriff/welche Begriffe der Nutzer als nächstes auswählt. In [Abbildung 8](#abb008) und [Abbildung 9](#abb009) wird eine Möglichkeit deutlich wie dieser erste Ansatz visuell umgesetzt werden könnte. Je nach Begriffsauswahl sind eventuell zusätzliche Auswahlmöglichkeiten nötig um weiter filtern zu können.
 
-PIC 8
-PIC 9
+<a name="abb008"></a>
+![abb008]()   
+[Abbildung 8: Erster Ansatz einer neuen Navigationsleiste mit NLI_1](#quellen) 
+
+<a name="abb009"></a>
+![abb009]()   
+[Abbildung 9: Erster Ansatz einer neuen Navigationsleiste mit NLI_2](#quellen) 
 
 [*Startseite*](#top)
 
@@ -145,14 +154,18 @@ PIC 9
 
 Die neue Navigationsleiste sollte sich im gleichen Stil wie die restliche Website präsentieren. Dadurch das sie zentral auf der Website gelegen sein sollte, würde es sich anbieten, sie an der gleichen Stelle wie die Alte zu platzieren. Form und Größe könnten ebenfalls beibehalten werden. Da ein kompletter Redesign der Medieninformatik Website ansteht, muss aber mit möglichen Abweichungen gerechnet werden. Sowohl Form als auch Farbe könnten je nach neuem Designguide stark variieren. Was bei der Erstellung eines neuen Desinguides bzw. Festlegung von Struktur, Größen und Formen der Elemente aber beachtet werden sollte, ist, dass eine bestimmte Breite der Suchleiste gegeben sein muss um den gebildeten Satz in entsprechender Größe darstellen zu können. 
 Da die Navigationsleiste einer Website einen Ankerpunkt zu allen Sub-Pages darstellt, ist es wichtig hier eine klare Struktur zu erbringen. Der Nutzer muss eine Übersicht über die Themen der Website und die einfache Weiterleitung zu diesen bekommen. Wie oben schon angesprochen, ist die Unterteilung in die drei Interessensgruppen wichtig, da auf der Website Inhalte angeboten werden, die für manche Nutzergruppen weniger relevant sind als für andere. 
-Da die Kategorien und deren Inhalte der Website vor einer Neugestaltung erst dokumentiert werden müssen findet sich in -----------------Abbildung 10------------------- eine tabellarische Auflistung aller Pages und der dazugehörigen Sub-Pages. Wie in -------------------Abbildung 7---------------------- bereits gezeigt, lässt sich daraus eine neue Tabelle erstellen welche die veränderten und/oder aktualisierten Kategorien in Zusammenhang zu ihren relevanten Interessengruppen und den dazugehörigen Informationen darstellt.
+Da die Kategorien und deren Inhalte der Website vor einer Neugestaltung erst dokumentiert werden müssen findet sich in [Abbildung 10](#abb010) eine tabellarische Auflistung aller Pages und der dazugehörigen Sub-Pages. Wie in [Abbildung 7](#abb007) bereits gezeigt, lässt sich daraus eine neue Tabelle erstellen welche die veränderten und/oder aktualisierten Kategorien in Zusammenhang zu ihren relevanten Interessengruppen und den dazugehörigen Informationen darstellt.
 
 
-------------PIC 10----------------
+<a name="abb010"></a>
+![abb010]()   
+[Abbildung 10: Auflistung der aktuellen Kategorien der MI-Website und ihren Inhalten](#quellen) 
 
-Um die Navigation des Nutzers weiter zu vereinfachen wäre eine Pfadangabe hilfreich, die ihm dabei unterstützt, herauszufinden, in welcher Rubrik er sich gerade befindet. Auch hier lassen sich NLI-Elemente einbauen indem man z.B. den Pfad in einen Satz integriert ------------------(Abbildung 11)-------------------------.
+Um die Navigation des Nutzers weiter zu vereinfachen wäre eine Pfadangabe hilfreich, die ihm dabei unterstützt, herauszufinden, in welcher Rubrik er sich gerade befindet. Auch hier lassen sich NLI-Elemente einbauen indem man z.B. den Pfad in einen Satz integriert ([Abbildung 11](#abb011)).
 
-PIC 11
+<a name="abb011"></a>
+![abb011]()   
+[Abbildung 11: Beispiel Pfadangabe](#quellen) 
 
 Dabei ist es über die fettgedruckten Wörter jederzeit möglich in die entsprechende Rubrik zu wechseln. Um die Pfadangabe attraktiver zu gestalten wäre es sinnvoll diese im gleichen Stil wie die eigentliche Suche zu präsentieren. In diesem Fall würde die Pfadangabe aus dem Satz bestehen, welchen man wärend der Suche gebildet hat. Um eine neue Suche durchzuführen wäre, je nach Art der Umsetzung der Navigationsleiste, eine Möglichkeit durch klicken auf die selber ausgewählten Satzbausteine die Suche zu aktualisieren. Hat man „Ich bin Studienganginteressierte/r und suche Informationen zu den Mitarbeitern der MI.“ gebildet, lässt sich durch Auswählen von „Informationen zu den Mitarbeitern der MI.“ eine neue Suche im Bereich „Studienganginteressierte/r“ starten.
 
@@ -166,10 +179,15 @@ Dabei ist es über die fettgedruckten Wörter jederzeit möglich in die entsprec
 Da im Zuge eines Redesigns die Medieninformatik Website umgestaltet werden soll lässt sich nicht eindeutig sagen wie die Ergebnisse präsentiert werden können. Ein paar Möglichkeiten möchte ich hier dennoch aufführen.
 Durch die Auswahl aus vordefinierten Begriffen wird der Nutzer gezielt durch die Website geleitet und hat die Möglichkeit jedes größere Thema kennen zu lernen. Da auf den einzelnen Themenseiten aber durchaus auch Weiterleitungen vorkommen, die zum großen Teil nur über diesen einen Link direkt aufrufbar sind, müssen die Inhalte der besagten Sub-Pages auch einfach zugänglich sein.
 Eine Möglichkeit der Realisierung wäre auf der Themenseite jegliche verwandte Themenbereiche zu denen Weiterleitungen existieren, und die nicht direkt über die Oberkategorie aufrufbar sind, aufzulisten. Dafür müsste die Page neugestaltet und ihre Inhalte neu sortiert werden. Es müsste zu jeder Kategorie die verwandten, existierenden Sub-Pages analysiert und neu zugeordnet werden.
-In -----------Abbildung 12-------------- und Abbildung 13----------------------- ist so ein mögliches Aussehen schematisch dokumentiert.
+In [Abbildung 12](#abb012) und [Abbildung 13](#abb013) ist so ein mögliches Aussehen schematisch dokumentiert.
 
-PIC 12
-PIC 13
+<a name="abb012"></a>
+![abb012]()   
+[Abbildung 12: Präsentation der Ergebnisse in Übersichtsliste_1](#quellen) 
+
+<a name="abb013"></a>
+![abb013]()   
+[Abbildung 13: Präsentation der Ergebnisse in Übersichtsliste_2](#quellen) 
 
 Eine andere Möglichkeit wäre die Pages inhaltlich nicht zu verändern und alle aktuell bestehenden Weiterleitungen zu belassen. Durch Interaktion mit eine dieser Links würde die Sub-Page aufgerufen werden, die Navigationsleiste verändert sich aber nicht. Hat man z.B. in der neuen Navigationsleiste den Satz „Ich bin Studienganginteressierte/r und suche Informationen über den Bachelor.“ gebildet und klickt dann den Link „Modulübersicht und Beschreibung“ an, wird der Inhalt der Sub-Page wie gewohnt aufgerufen, die Navigationsleiste verändert sich aber nicht. Sinn ergeben würde es aber, diese um einen „Zurück“-Button zu erweitern, sodass der User jederzeit bequem zu seiner eigentlichen Suchanfrage zurückkommen kann.
 Ein weiterer Punkt den es zu betrachten gilt wäre welche Informationen beim erstmaligen Aufrufen der Website angezeigt werden (Startseite). Es wäre denkbar das allgemeine Informationen, die für jede Interessensgruppe relevant sind, wie z.B. allgemeine News aus dem Bereich 
@@ -177,7 +195,7 @@ Ein weiterer Punkt den es zu betrachten gilt wäre welche Informationen beim ers
 Man kann außerdem davon ausgehen, dass die Website in dem Bereich zwischen Abschluss des Abiturs und Beginn bzw. Ende der Einschreibungszeiten für den Studiengang häufiger besucht wird als sonst. Um es hier dem potenziellen neuen Studenten der Medieninformatik einfacher zu machen, wären Informationen die für die/den Studienganginteressierte/n relevant sind wichtige Kandidaten für die Startseite. Darunter würden z.B. Informationen zur Einschreibung, Vorstellung von Projekten aus dem letzten Semester oder aktuelle Neuerungen im Studiengang und/oder am Campus Gummersbach fallen.
 Eine weitere Möglichkeit zur Gestaltung der Startseite oder für eine Vorauswahl bei der Satzbildung innerhalb der Navigationsleiste wäre ein Pre-Build für jede der Interessensgruppen, sodass bereits eine Vorauswahl vom System getroffen wird. Wie dieser Pre-Build aussieht ließe sich anhand von Nutzerstatistiken festlegen, z.B. welche Seite besonders häufig aufgerufen wird. Anhand dieser Statistik ließe sich auch sicher ableiten welche Seite für welche Interessensgruppe am interessantesten ist, woraufhin auf diese Seiten besser eingegangen werden kann. Da Studienganginteressierte sich vermutlich in erster Linie für die stattfindenden Module oder allgemein „Was ist die MI?“ interessieren, wären diese Informationen gute Möglichkeiten für einen Pre-Build.
 Zu überlegen wäre außerdem wie die Navigationsleiste beim ersten betreten der Website, der Startseite, aussieht. Sofern ein Pre-Build gesetzt wurde, wäre es denkbar diesen gebildeten Satz als Initial-Suchleiste anzuzeigen. 
-Eine andere Möglichkeit wäre das Darstellen von Lücken im zu bildenden Satz, sodass der User direkt merkt, dass er dort etwas ausfüllen kann ---------------(siehe Abbildung 7)-----------------------. Somit würde die Navigationsleiste einen zusätzlichen Blickfang darstellen.
+Eine andere Möglichkeit wäre das Darstellen von Lücken im zu bildenden Satz, sodass der User direkt merkt, dass er dort etwas ausfüllen kann ([siehe Abbildung 7](#abb007)). Somit würde die Navigationsleiste einen zusätzlichen Blickfang darstellen.
 Ein großer Eyecatcher wäre auch ein Schriftzug innerhalb der Navigationsleiste mit erhöhter Textgröße der z.B. besagt: „Suche starten.“, “Ich suche…“ oder“ Was möchten Sie wissen?“ Durch klicken auf diesen Eyecatcher würde man die neu modellierte NLI Suche starten.
 
 
@@ -225,15 +243,30 @@ Anhand meiner erarbeiteten Ergebnisse habe ich verschiedene Möglichkeiten entwi
 
 
 
+* <a href="https://www.jroehm.com/2014/01/ui-pattern-natural-language-form/" target="_blank">https://www.jroehm.com</a>   
+* <a href="http://www.cpanel.stpaulsscience.org/gceict/specifications/wjec/unit1/technical/hci/natural.htm" target="_blank">http://www.cpanel.stpaulsscience.org</a>   
+* <a href="https://www.fh-muenster.de/index.php" target="_blank">https://www.fh-muenster.de</a>   
+* <a href="http://www.aclweb.org/anthology/J/J82/J82-2002.pdf" target="_blank">http://www.aclweb.org</a>   
+* <a href="https://www.medieninformatik.th-koeln.de/website/general/startseite/startseite_527/de/de_startseite_articl_1.php" target="_blank">https://www.medieninformatik.th-koeln.de</a>   
+
+
+
+* [*Abbildung 1*](#abb001): <a href="" target="_blank"></a> 
+* [*Abbildung 2*](#abb002): <a href="" target="_blank"></a> 
+* [*Abbildung 3*](#abb003): <a href="" target="_blank"></a> 
+* [*Abbildung 4*](#abb004): <a href="" target="_blank"></a> 
+* [*Abbildung 5*](#abb005): <a href="" target="_blank"></a> 
+* [*Abbildung 6*](#abb006): <a href="" target="_blank"></a> 
+* [*Abbildung 7*](#abb007): <a href="" target="_blank"></a> 
+* [*Abbildung 8*](#abb008): <a href="" target="_blank"></a> 
+* [*Abbildung 9*](#abb009): <a href="" target="_blank"></a> 
+* [*Abbildung 10*](#abb010): <a href="" target="_blank"></a> 
+* [*Abbildung 11*](#abb011): <a href="" target="_blank"></a> 
+* [*Abbildung 12*](#abb012): <a href="" target="_blank"></a> 
+* [*Abbildung 13*](#abb013): <a href="" target="_blank"></a> 
+
 [*Startseite*](#top)
 
-
-
-* <a href="https://dpunkt.de/leseproben/3884/4_Einfuehrung%20in%20die%20Performance-Optimierung.pdf" target="_blank">https://dpunkt.de/leseproben/3884/4_Einfuehrung%20in%20die%20Performance-Optimierung.pdf</a>   
-
-
-
-* [*Abbildung 1*](#abb001): <a href="https://www.codecentric.de/kompetenzen/publikationen/performance-im-umfeld-von-webanwendungen/" target="_blank">https://www.codecentric.de</a>     
 
 
 
