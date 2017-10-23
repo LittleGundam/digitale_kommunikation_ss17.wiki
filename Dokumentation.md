@@ -244,6 +244,8 @@ Anhand meiner erarbeiteten Ergebnisse habe ich verschiedene Möglichkeiten entwi
 
 
 
+* <a href="https://www.lukew.com/ff/entry.asp?1007" target="_blank">https://www.lukew.com</a> 
+* <a href="http://www.kalzumeus.com/2010/02/27/lesson-from-madlibs-signup-fad-do-your-own-tests/" target="_blank">http://www.kalzumeus.com</a> 
 * <a href="https://www.jroehm.com/2014/01/ui-pattern-natural-language-form/" target="_blank">https://www.jroehm.com</a>   
 * <a href="http://www.cpanel.stpaulsscience.org/gceict/specifications/wjec/unit1/technical/hci/natural.htm" target="_blank">http://www.cpanel.stpaulsscience.org</a>   
 * <a href="https://www.fh-muenster.de/index.php" target="_blank">https://www.fh-muenster.de</a>   
